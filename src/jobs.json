@@ -1,0 +1,8 @@
+[
+  {
+    "name": "example",
+    "url": "https://example.com",
+    "method": "GET",
+    "every_hours": 1
+  }
+]
